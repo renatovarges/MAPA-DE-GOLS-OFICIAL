@@ -2514,6 +2514,75 @@
           }
         }
       ]
+    },
+    "37": {
+      "roundNumber": 37,
+      "date": "2026-11-28",
+      "opponent": "botafogo",
+      "home": false,
+      "created_goals": [
+        {
+          "pass": {
+            "x": 58.333333333333336,
+            "y": 51
+          },
+          "shot": {
+            "x": 83.0393459,
+            "y": 49.08838
+          },
+          "assistPlayer": {
+            "id": "114208",
+            "name": "Alejo Véliz",
+            "fullName": "Alejo Véliz",
+            "position": "Atacante",
+            "side": null,
+            "team": "bahia"
+          },
+          "shotPlayer": {
+            "id": "106822",
+            "name": "Rodrigo Nestor",
+            "fullName": "Rodrigo Nestor Bertalia",
+            "position": "Meia",
+            "side": null,
+            "team": "bahia"
+          }
+        },
+        {
+          "pass": null,
+          "shot": {
+            "x": 79.6110659,
+            "y": 42.12237999999999
+          },
+          "assistPlayer": null,
+          "shotPlayer": {
+            "id": "107173",
+            "name": "Michel Araújo",
+            "fullName": "Michel Daryl Araújo Villar",
+            "position": "Meia",
+            "side": null,
+            "team": "bahia"
+          }
+        }
+      ],
+      "conceded_goals": [
+        {
+          "pass": null,
+          "shot": {
+            "x": 11.65885999999999,
+            "y": 33.646
+          },
+          "assistPlayer": null,
+          "shotPlayer": {
+            "id": "72493",
+            "name": "Alex Telles",
+            "fullName": "Alex Nicolao Telles",
+            "position": "Lateral",
+            "side": null,
+            "team": "botafogo"
+          },
+          "is_penalty": true
+        }
+      ]
     }
   }
 }
