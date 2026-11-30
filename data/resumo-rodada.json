@@ -3,8 +3,8 @@
   "tipoLeitura": "pre-jogo",
   "rodada": 38,
   "rodadaDados": 36,
-  "janelaAte": "2026-11-28",
-  "geradoEm": "2026-11-29T04:44:04.645Z",
+  "janelaAte": "2026-11-29",
+  "geradoEm": "2026-11-30T05:17:28.104Z",
   "jogos": [
     {
       "id": 237549,
@@ -80,28 +80,41 @@
   "conclusoes": [
     {
       "tipo": "convergencia",
+      "titulo": "Santos tem um encaixe favorável contra o Botafogo",
+      "chamada": "MARCA GOLS COM SEUS MEIAS",
+      "timeDestaque": "santos",
+      "frase": "O Santos marca gols com seus meias a uma média de 0,60 por jogo, aparecendo em 4 dos últimos 10 jogos. O Botafogo sofre gols de meias a uma média de 0,60 por jogo, aparecendo em 4 dos últimos 10 jogos, enquanto a referência do campeonato é 0,24 por jogo. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
+      "times": [
+        "santos",
+        "botafogo"
+      ],
+      "scout": "gols",
+      "chave": "posicao:meia"
+    },
+    {
+      "tipo": "convergencia",
       "titulo": "Vasco tem um encaixe favorável contra o Vitória",
-      "chamada": "FINALIZAÇÕES COM SEUS LATERAIS-DIREITOS",
+      "chamada": "MARCA GOLS APÓS CRUZAMENTOS",
       "timeDestaque": "vasco",
-      "frase": "O Vasco produz finalizações com seus laterais-direitos a uma média de 1,9 por jogo, aparecendo em 10 dos últimos 10 jogos. O Vitória cede finalizações para laterais-direitos adversários a uma média de 1,3 por jogo, aparecendo em 5 dos últimos 10 jogos, enquanto a referência do campeonato é 0,7 por jogo. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
+      "frase": "O Vasco marca gols após cruzamentos a uma média de 0,60 por jogo, aparecendo em 4 dos últimos 10 jogos. O Vitória sofre gols após cruzamentos a uma média de 0,50 por jogo, aparecendo em 5 dos últimos 10 jogos, enquanto a referência do campeonato é 0,28 por jogo. Na prática, observe os jogadores mais envolvidos nas bolas aéreas e na conclusão de cruzamentos.",
       "times": [
         "vasco",
         "vitoria"
       ],
-      "scout": "finalizacoes",
-      "chave": "posicao:lateral-direito"
+      "scout": "gols",
+      "chave": "origem:cruzamento"
     },
     {
       "tipo": "convergencia",
-      "titulo": "Flamengo tem um encaixe favorável contra o Chapecoense",
-      "chamada": "MARCA GOLS COM SEUS MEIAS",
-      "timeDestaque": "flamengo",
-      "frase": "O Flamengo marca gols com seus meias a uma média de 0,70 por jogo, aparecendo em 6 dos últimos 10 jogos. O Chapecoense sofre gols de meias a uma média de 0,40 por jogo, aparecendo em 3 dos últimos 10 jogos, enquanto a referência do campeonato é 0,24 por jogo. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
+      "titulo": "Chapecoense tem um encaixe favorável contra o Flamengo",
+      "chamada": "PARTICIPAÇÕES EM GOLS COM SEUS MEIAS",
+      "timeDestaque": "chapecoense",
+      "frase": "O Chapecoense soma participações em gols com seus meias a uma média de 0,70 por jogo, aparecendo em 4 dos últimos 10 jogos. O Flamengo cede participações em gols para meias adversários a uma média de 1,00 por jogo, aparecendo em 7 dos últimos 10 jogos, enquanto a referência do campeonato é 0,43 por jogo. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
       "times": [
-        "flamengo",
-        "chapecoense"
+        "chapecoense",
+        "flamengo"
       ],
-      "scout": "gols",
+      "scout": "participacoes",
       "chave": "posicao:meia"
     },
     {
@@ -118,32 +131,6 @@
       "chave": "posicao:volante"
     },
     {
-      "tipo": "convergencia",
-      "titulo": "Palmeiras tem um encaixe favorável contra o Coritiba",
-      "chamada": "FINALIZAÇÕES COM SEUS MEIAS",
-      "timeDestaque": "palmeiras",
-      "frase": "O Palmeiras produz finalizações com seus meias a uma média de 6,0 por jogo, aparecendo em 10 dos últimos 10 jogos. O Coritiba cede finalizações para meias adversários a uma média de 4,3 por jogo, aparecendo em 10 dos últimos 10 jogos, enquanto a referência do campeonato é 2,5 por jogo. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
-      "times": [
-        "palmeiras",
-        "coritiba"
-      ],
-      "scout": "finalizacoes",
-      "chave": "posicao:meia"
-    },
-    {
-      "tipo": "forca-ofensiva-propria",
-      "titulo": "Grêmio mantém um padrão ofensivo recorrente",
-      "chamada": "MARCA GOLS APÓS COBRANÇAS DE FALTA",
-      "timeDestaque": "gremio",
-      "frase": "O Grêmio marca gols após cobranças de falta a uma média de 0,30 por jogo, aparecendo em 3 dos últimos 10 jogos, acima da referência de 0,03 do campeonato. O Mirassol não apresenta uma fragilidade igualmente forte nesse recorte, mas a repetição desse padrão pelo Grêmio mantém o alerta. Na prática, observe os jogadores mais presentes nessa característica ofensiva.",
-      "times": [
-        "gremio",
-        "mirassol"
-      ],
-      "scout": "gols",
-      "chave": "origem:falta"
-    },
-    {
       "tipo": "fragilidade-defensiva-propria",
       "titulo": "Athletico-PR apresenta uma vulnerabilidade que merece atenção",
       "chamada": "SOFRE GOLS APÓS COBRANÇAS DE FALTA",
@@ -157,19 +144,6 @@
       "chave": "origem:falta"
     },
     {
-      "tipo": "fragilidade-defensiva-propria",
-      "titulo": "Athletico-PR apresenta uma vulnerabilidade que merece atenção",
-      "chamada": "CEDE PARTICIPAÇÕES EM GOLS PARA ZAGUEIROS ADVERSÁRIOS",
-      "timeDestaque": "athletico-pr",
-      "frase": "O Athletico-PR cede participações em gols para zagueiros adversários a uma média de 0,70 por jogo, aparecendo em 5 dos últimos 10 jogos, acima da referência de 0,14 do campeonato. O São Paulo não tem essa característica entre suas marcas ofensivas mais fortes, mas a vulnerabilidade do adversário é recorrente e merece atenção. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
-      "times": [
-        "sao-paulo",
-        "athletico-pr"
-      ],
-      "scout": "participacoes",
-      "chave": "posicao:zagueiro"
-    },
-    {
       "tipo": "forca-ofensiva-propria",
       "titulo": "Corinthians mantém um padrão ofensivo recorrente",
       "chamada": "PARTICIPAÇÕES EM GOLS COM SEU PONTA DIREITA",
@@ -181,19 +155,43 @@
       ],
       "scout": "participacoes",
       "chave": "posicao:ponta-direita"
+    },
+    {
+      "tipo": "forca-ofensiva-propria",
+      "titulo": "Internacional mantém um padrão ofensivo recorrente",
+      "chamada": "FINALIZAÇÕES COM SEU PONTA DIREITA",
+      "timeDestaque": "internacional",
+      "frase": "O Internacional produz finalizações com seu ponta direita a uma média de 3,7 por jogo, aparecendo em 9 dos últimos 10 jogos, acima da referência de 1,3 do campeonato. O Cruzeiro não apresenta uma fragilidade igualmente forte nesse recorte, mas a repetição desse padrão pelo Internacional mantém o alerta. Na prática, priorize os jogadores dessa posição que tenham participação ofensiva recorrente.",
+      "times": [
+        "internacional",
+        "cruzeiro"
+      ],
+      "scout": "finalizacoes",
+      "chave": "posicao:ponta-direita"
+    },
+    {
+      "tipo": "destaque-defensivo",
+      "frase": "Internacional apresenta o melhor controle defensivo da amostra: permite cerca de 11,2 finalizações por jogo. Fluminense (11,5 por jogo) e Corinthians (11,5 por jogo) também estão entre as defesas que menos permitem chutes. Na prática, são as equipes que mais reduzem o volume ofensivo dos adversários.",
+      "times": [
+        "internacional",
+        "fluminense",
+        "corinthians"
+      ],
+      "chamada": "CONTROLE DEFENSIVO",
+      "timeDestaque": "internacional"
     }
   ],
   "statusAtualizacao": {
     "estado": "parcial",
     "rodada": 36,
-    "jogosProcessados": 4,
+    "jogosProcessados": 9,
     "jogosEsperados": 10,
-    "timesAtualizados": 8,
+    "timesAtualizados": 18,
     "timesEsperados": 20,
     "frasesAtualizadas": true,
     "leituraEstrategicaAtualizada": true,
-    "atualizadoEm": "2026-11-29T04:44:04.645Z",
-    "ultimaPartidaEm": "2026-11-28",
+    "atualizadoEm": "2026-11-30T05:17:28.104Z",
+    "ultimaPartidaEm": "2026-11-29",
     "rodadaLeitura": 38
   }
 }
