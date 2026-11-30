@@ -1,11 +1,11 @@
 {
   "teamKey": "internacional",
-  "geradoEm": "2026-11-29T04:44:00.363Z",
+  "geradoEm": "2026-11-30T05:17:23.949Z",
   "ataca": [
     "No Internacional, o ponta-direita registra cerca de 3 finalizações por jogo. É uma posição a observar na escalação.",
-    "O Internacional registra cerca de 4 finalizações por jogo em jogadas construídas pelo lado direito. O ponta-direita é quem mais finaliza nesse tipo de jogada.",
+    "O Internacional registra cerca de 3 finalizações por jogo após sobras de bola. O ponta-direita é quem mais finaliza nesse tipo de jogada.",
     "No Internacional, passes do meia originam cerca de 3 finalizações por jogo.",
-    "O Internacional registra cerca de 6 finalizações por jogo de fora da área. O meia é quem mais finaliza nesse tipo de jogada."
+    "O Internacional registra cerca de 6 finalizações por jogo de fora da área. O volante é quem mais finaliza nesse tipo de jogada."
   ],
   "evidenciasAtaca": [
     {
@@ -13,7 +13,7 @@
       "confianca": "padrao-consolidado"
     },
     {
-      "chave": "ladoDaJogada|direita|ponta-direita",
+      "chave": "origem|REBATIDA|ponta-direita",
       "confianca": "padrao-consolidado"
     },
     {
@@ -21,17 +21,17 @@
       "confianca": "padrao-consolidado"
     },
     {
-      "chave": "area|fora-da-area|meia",
+      "chave": "area|fora-da-area|volante",
       "confianca": "padrao-consolidado"
     }
   ],
   "evidenciasSofre": [
     {
-      "chave": "ladoDaJogada|esquerda|atacante-area",
+      "chave": "posicao|ponta-esquerda|",
       "confianca": "padrao-consolidado"
     },
     {
-      "chave": "posicao|ponta-esquerda|",
+      "chave": "ladoDaJogada|esquerda|atacante-area",
       "confianca": "padrao-consolidado"
     },
     {
@@ -40,8 +40,8 @@
     }
   ],
   "sofre": [
-    "O Internacional cede cerca de 3 finalizações por jogo em ataques pelo lado esquerdo de sua defesa. Atenção: o atacante de área adversário é quem mais finaliza nesses lances.",
     "O Internacional cede cerca de 2 finalizações por jogo ao ponta-esquerda adversário. É uma posição a observar contra essa defesa.",
+    "O Internacional cede cerca de 3 finalizações por jogo em ataques pelo lado esquerdo de sua defesa. Atenção: o atacante de área adversário é quem mais finaliza nesses lances.",
     "O Internacional cede cerca de 2 finalizações por jogo após cruzamentos. Atenção: o atacante de área adversário é quem mais finaliza nesses lances."
   ]
 }
