@@ -2515,6 +2515,111 @@
         }
       ],
       "conceded_goals": []
+    },
+    "37": {
+      "roundNumber": 37,
+      "date": "2026-11-29",
+      "opponent": "flamengo",
+      "home": true,
+      "created_goals": [
+        {
+          "pass": {
+            "x": 91.66666666666666,
+            "y": 5.666666666666666
+          },
+          "shot": {
+            "x": 82.55367290000001,
+            "y": 39.083999999999996
+          },
+          "assistPlayer": {
+            "id": "84339",
+            "name": "Bruno Melo",
+            "fullName": "Bruno Ferreira Melo",
+            "position": "Lateral",
+            "side": null,
+            "team": "coritiba"
+          },
+          "shotPlayer": {
+            "id": "84626",
+            "name": "Josué",
+            "fullName": "Josué Filipe Soares Pesqueira",
+            "position": "Meia",
+            "side": null,
+            "team": "coritiba"
+          }
+        },
+        {
+          "pass": {
+            "x": 91.66666666666666,
+            "y": 51
+          },
+          "shot": {
+            "x": 85.88672290000001,
+            "y": 45.10399999999999
+          },
+          "assistPlayer": {
+            "id": "84626",
+            "name": "Josué",
+            "fullName": "Josué Filipe Soares Pesqueira",
+            "position": "Meia",
+            "side": null,
+            "team": "coritiba"
+          },
+          "shotPlayer": {
+            "id": "82628",
+            "name": "Tinga",
+            "fullName": "Guilherme de Jesus da Silva",
+            "position": "Lateral",
+            "side": null,
+            "team": "coritiba"
+          }
+        }
+      ],
+      "conceded_goals": [
+        {
+          "pass": {
+            "x": 54.33333333333333,
+            "y": 39.666666666666664
+          },
+          "shot": {
+            "x": 14.103414099999995,
+            "y": 43.582440000000005
+          },
+          "assistPlayer": {
+            "id": "84735",
+            "name": "Jorginho",
+            "fullName": "Jorge Luiz Frello Filho",
+            "position": "Meia",
+            "side": null,
+            "team": "flamengo"
+          },
+          "shotPlayer": {
+            "id": "98873",
+            "name": "Samuel Lino",
+            "fullName": "Samuel Dias Lino",
+            "position": "Atacante",
+            "side": null,
+            "team": "flamengo"
+          }
+        },
+        {
+          "pass": null,
+          "shot": {
+            "x": 11.65885999999999,
+            "y": 33.646
+          },
+          "assistPlayer": null,
+          "shotPlayer": {
+            "id": "94583",
+            "name": "Pedro",
+            "fullName": "Pedro Guilherme Abreu dos Santos",
+            "position": "Atacante",
+            "side": null,
+            "team": "flamengo"
+          },
+          "is_penalty": true
+        }
+      ]
     }
   }
 }
