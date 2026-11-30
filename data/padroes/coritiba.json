@@ -1,13 +1,17 @@
 {
   "teamKey": "coritiba",
-  "geradoEm": "2026-11-29T04:44:00.363Z",
+  "geradoEm": "2026-11-30T05:17:23.949Z",
   "ataca": [
+    "O Coritiba registra cerca de 5 finalizações por jogo de fora da área. O meia é quem mais finaliza nesse tipo de jogada.",
     "No Coritiba, o ponta-esquerda registra cerca de 3 finalizações por jogo. É uma posição a observar na escalação.",
     "No Coritiba, passes do ponta-esquerda originam cerca de 2 finalizações por jogo.",
-    "O Coritiba registra cerca de 3 finalizações por jogo em jogadas construídas pelo lado esquerdo. O ponta-esquerda é quem mais finaliza nesse tipo de jogada.",
-    "O Coritiba registra cerca de 5 finalizações por jogo de fora da área. O meia é quem mais finaliza nesse tipo de jogada."
+    "O Coritiba registra cerca de 3 finalizações por jogo em jogadas construídas pelo lado esquerdo. O ponta-esquerda é quem mais finaliza nesse tipo de jogada."
   ],
   "evidenciasAtaca": [
+    {
+      "chave": "area|fora-da-area|meia",
+      "confianca": "padrao-consolidado"
+    },
     {
       "chave": "posicao|ponta-esquerda|",
       "confianca": "padrao-consolidado"
@@ -19,10 +23,6 @@
     {
       "chave": "ladoDaJogada|esquerda|ponta-esquerda",
       "confianca": "padrao-consolidado"
-    },
-    {
-      "chave": "area|fora-da-area|meia",
-      "confianca": "padrao-consolidado"
     }
   ],
   "evidenciasSofre": [
@@ -31,11 +31,11 @@
       "confianca": "padrao-consolidado"
     },
     {
-      "chave": "ladoDaJogada|direita|meia",
+      "chave": "assistentePosicao|meia|",
       "confianca": "padrao-consolidado"
     },
     {
-      "chave": "assistentePosicao|meia|",
+      "chave": "ladoDaJogada|esquerda|meia",
       "confianca": "padrao-consolidado"
     },
     {
@@ -44,9 +44,9 @@
     }
   ],
   "sofre": [
-    "O Coritiba cede cerca de 3 finalizações por jogo ao meia adversário. É uma posição a observar contra essa defesa.",
-    "O Coritiba cede cerca de 4 finalizações por jogo em ataques pelo lado direito de sua defesa. Atenção: o meia adversário é quem mais finaliza nesses lances.",
+    "O Coritiba cede cerca de 4 finalizações por jogo ao meia adversário. É uma posição a observar contra essa defesa.",
     "O Coritiba cede cerca de 3 finalizações por jogo após passes do meia adversário.",
-    "O Coritiba cede cerca de 9 finalizações por jogo de dentro da área. Atenção: o atacante de área adversário é quem mais finaliza nesses lances."
+    "O Coritiba cede cerca de 4 finalizações por jogo em ataques pelo lado esquerdo de sua defesa. Atenção: o meia adversário é quem mais finaliza nesses lances.",
+    "O Coritiba cede cerca de 10 finalizações por jogo de dentro da área. Atenção: o atacante de área adversário é quem mais finaliza nesses lances."
   ]
 }
