@@ -1,23 +1,23 @@
 {
   "teamKey": "remo",
-  "geradoEm": "2026-11-29T04:44:00.363Z",
+  "geradoEm": "2026-11-30T05:17:23.949Z",
   "ataca": [
-    "O Remo registra cerca de 6 finalizações por jogo de fora da área. O volante é quem mais finaliza nesse tipo de jogada.",
     "No Remo, passes do volante originam cerca de 2 finalizações por jogo.",
     "No Remo, o volante registra cerca de 2 finalizações por jogo. É uma posição a observar na escalação.",
+    "O Remo registra cerca de 6 finalizações por jogo de fora da área. O volante é quem mais finaliza nesse tipo de jogada.",
     "O Remo registra cerca de 2 finalizações por jogo após cruzamentos. O atacante de área é quem mais finaliza nesse tipo de jogada."
   ],
   "evidenciasAtaca": [
-    {
-      "chave": "area|fora-da-area|volante",
-      "confianca": "padrao-consolidado"
-    },
     {
       "chave": "assistentePosicao|volante|",
       "confianca": "padrao-consolidado"
     },
     {
       "chave": "posicao|volante|",
+      "confianca": "padrao-consolidado"
+    },
+    {
+      "chave": "area|fora-da-area|volante",
       "confianca": "padrao-consolidado"
     },
     {
