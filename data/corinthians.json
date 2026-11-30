@@ -2272,6 +2272,81 @@
           }
         }
       ]
+    },
+    "37": {
+      "roundNumber": 37,
+      "date": "2026-11-29",
+      "opponent": "gremio",
+      "home": true,
+      "created_goals": [
+        {
+          "pass": null,
+          "shot": {
+            "x": 86.15812840000001,
+            "y": 27.148059999999994
+          },
+          "assistPlayer": null,
+          "shotPlayer": {
+            "id": "100652",
+            "name": "Yuri Alberto",
+            "fullName": "Yuri Alberto Monteiro da Silva",
+            "position": "Atacante",
+            "side": null,
+            "team": "corinthians"
+          }
+        },
+        {
+          "pass": {
+            "x": 91.66666666666666,
+            "y": 5.666666666666666
+          },
+          "shot": {
+            "x": 81.68231840000001,
+            "y": 38.672059999999995
+          },
+          "assistPlayer": {
+            "id": "98720",
+            "name": "Angileri",
+            "fullName": "Fabrizio Germán Angileri - Fabricio",
+            "position": "Lateral",
+            "side": null,
+            "team": "corinthians"
+          },
+          "shotPlayer": {
+            "id": "118844",
+            "name": "Kaio César",
+            "fullName": "Kaio César Andrade Lima",
+            "position": "Atacante",
+            "side": null,
+            "team": "corinthians"
+          }
+        },
+        {
+          "shot": null,
+          "pass": null,
+          "assistPlayer": null,
+          "shotPlayer": null,
+          "isOwnGoal": true
+        }
+      ],
+      "conceded_goals": [
+        {
+          "pass": null,
+          "shot": {
+            "x": 8.699111599999995,
+            "y": 44.57316
+          },
+          "assistPlayer": null,
+          "shotPlayer": {
+            "id": "142004",
+            "name": "Amuzu",
+            "fullName": "Francis Amuzu",
+            "position": "Atacante",
+            "side": null,
+            "team": "gremio"
+          }
+        }
+      ]
     }
   }
 }
