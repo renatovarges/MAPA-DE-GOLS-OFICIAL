@@ -1,9 +1,9 @@
 {
   "teamKey": "atletico-mg",
-  "geradoEm": "2026-11-30T05:17:23.949Z",
+  "geradoEm": "2026-12-01T13:11:46.483Z",
   "ataca": [
     "O Atlético-MG registra cerca de 4 finalizações por jogo em jogadas construídas pelo lado direito. O meia é quem mais finaliza nesse tipo de jogada.",
-    "O Atlético-MG registra cerca de 9 finalizações por jogo de dentro da área. O meia é quem mais finaliza nesse tipo de jogada.",
+    "O Atlético-MG registra cerca de 8 finalizações por jogo de dentro da área. O meia é quem mais finaliza nesse tipo de jogada.",
     "No Atlético-MG, passes do meia originam cerca de 4 finalizações por jogo.",
     "No Atlético-MG, o ponta-direita registra cerca de 2 finalizações por jogo. É uma posição a observar na escalação."
   ],
@@ -27,16 +27,21 @@
   ],
   "evidenciasSofre": [
     {
+      "chave": "assistentePosicao|meia|",
+      "confianca": "padrao-consolidado"
+    },
+    {
       "chave": "ladoDaJogada|esquerda|atacante-area",
       "confianca": "padrao-consolidado"
     },
     {
-      "chave": "assistentePosicao|meia|",
+      "chave": "origem|REBATIDA|ponta-esquerda",
       "confianca": "padrao-consolidado"
     }
   ],
   "sofre": [
+    "O Atlético-MG cede cerca de 2 finalizações por jogo após passes do meia adversário.",
     "O Atlético-MG cede cerca de 4 finalizações por jogo em ataques pelo lado esquerdo de sua defesa. Atenção: o atacante de área adversário é quem mais finaliza nesses lances.",
-    "O Atlético-MG cede cerca de 3 finalizações por jogo após passes do meia adversário."
+    "O Atlético-MG cede cerca de 3 finalizações por jogo após sobras de bola. Atenção: o ponta-esquerda adversário é quem mais finaliza nesses lances."
   ]
 }
